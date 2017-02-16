@@ -8,5 +8,6 @@ k(1, undefined, 2);
 k(1, null, 2)
 
 //this arguments can be accessed using arguments[] array
+//the arguments array does not include preset values
 
 ```
